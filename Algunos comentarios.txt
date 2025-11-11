@@ -1,0 +1,14 @@
+Para este taller utilicé datos de dos APIs diferentes:
+-Random user, que genera datos de usuarios aleatorios. 
+-Weather API, que me brinda los datos de la hora y el clima por ciudad o país.
+
+Utilizando los datos de locación del usuario generado, 
+con weather api logré mostrar la hora local y el clima de cada usuario según 
+su ciudad, y si no lo consigue lo intenta nuevamente con el país.
+
+Intenté utilizar los datos de latitud y longitud para hacer esto mismo, 
+pero me encontré con la traba de que estos son datos también aleatorios,
+por lo tanto la información que mostraba en cuanto a la hora y el clima eran incorrectos.
+
+Intenté poner en práctica la desestructuración de datos, categorizando algunos datos del usuario. 
+
